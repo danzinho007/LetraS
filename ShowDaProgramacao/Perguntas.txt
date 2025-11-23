@@ -1,0 +1,97 @@
+ShowDaProgramacao_Perguntas
+
+Site 
+https://curso.dev/show
+
+Dias no arquivo Dias.txt
+Perguntas = Respostas 
+
+-BjarneStroustrup = Dinamarca
+1-Bluetooth = Registro
+-BufferOverflow = 
+-Código redirecionamento = 307
+1Computed Goto = 
+2CSS Box Model = padding
+-CSS ream = 
+-DailyScrum = 
+3Debate clássico = Tabs vs espaços
+-Empresa 1911 = IBM
+-Empresa desenvolveu = Apple
+-Empresa LarryPage = Google
+-Empresa pioneira = Dell
+-Empresa streaming = Netflix
+-Encapsulamento = 
+4Endereço IPv6 = ::1
+-Estrutura de controle = if/else
+5Estrutuda de dados Redis = Strings
+-Finalidade principal = ResolverNomes
+6-Flexbox = 
+-Git = 
+-Git baixa = 
+-Git branch = LinhaIndependente
+-Git combina = GitMerge
+-Git configura = 
+-Git deleta = 
+-Git diferenças = 
+-Git histórico = git log
+-GuidoVanRossum = Holanda
+-HTTP code 200 = 
+6HTTP code 201 = 
+-HTTP code 404 = PáginaNãoEncontrada
+7HTTP status erro = 500
+-HTTP status redirecionamento = 
+8HTTPS = 
+9Java = protected
+10Java 8 = 
+11Java classe abstrata = Não
+-Java classe implementa = 
+-Java instanciar = 
+12Java palavra-chave = 
+13Java pula = 
+14Java recomendado = 
+15JavaScript array = for
+-JavaScript estrutura = 
+-JavaScript NaN = Para validar
+-JavaScript NaN = 
+-JavaScript OperadorTernário = 
+-JavaScript palavra-chave = continue
+-JavaScript valor = 
+18JOIN = 
+-JOIN retorna = LeftJoin
+-JVM arquitetura = YoungGeneration
+-JWT = JSON Web Token
+-MVP = 
+19Operador lógico = ||
+20PHP framework = Laravel 
+-Polimorfismo = 
+22PréProcessador = 
+-Primeiro produto = AppleI
+-Princípio Dry = 
+-Pseudoclasses = Selecionam estados
+-RasmusLerdorf = 
+-Roberto = Lua
+23Servidor resolvedor = 
+-Scrum cerimônia = SprintRetrospective
+-Servidor DNS = RootServer
+24Servidores DNS = 
+-Session hijackin = RouboDeToken
+25SOP = Scripts
+-SQL cláusula agrupa linhas = GroupBy
+-SQL função = 
+-SQL operador = IsNull
+-SQL palavra-chave = 
+-SQL TodosCampos = 
+-SQL valor = 
+26SSRF = 
+27Tail recursion = AVG()
+28URL = Uniform Resource Locator
+29USB = Universal Serial Bus
+-WIP = 
+30Your branch = você tem commits (Repetiu)
+-Yukihiro Matsumoto = Ruby
+-Yukihiro Matsumoto = Japão
+32-zIndex = Ter position diferente de static
+
+Erros : 1-2-3-4-5
+.raw
+.tiff
