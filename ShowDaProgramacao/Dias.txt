@@ -1,3 +1,4 @@
 DiaVídeo = 32 perguntas 
-Dia01 = 9 até 56 (+47)
-Dia02 = 9 até 93 (+84)
+
+Dia01 = 9 até 56  (+47)
+Dia02 = 9 até 101 (+92)
